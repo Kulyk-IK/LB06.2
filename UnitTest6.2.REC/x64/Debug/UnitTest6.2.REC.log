@@ -1,0 +1,5 @@
+﻿  UnitTest6.2.REC.cpp
+C:\Project\LB6.2\LB06.2.Rec\lab06.2.cpp(22,1): warning C4715: 'get_max_number': not all control paths return a value
+C:\Project\LB6.2\LB06.2.Rec\lab06.2.cpp(33,1): warning C4715: 'get_min_number': not all control paths return a value
+     Creating library C:\Project\LB6.2\x64\Debug\UnitTest6.2.REC.lib and object C:\Project\LB6.2\x64\Debug\UnitTest6.2.REC.exp
+  UnitTest6.2.REC.vcxproj -> C:\Project\LB6.2\x64\Debug\UnitTest6.2.REC.dll
